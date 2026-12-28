@@ -6,6 +6,7 @@ import Matches from './components/Matches';
 import Stats from './components/Stats';
 import { computeStats, getMVPs } from './utils/helpers';
 import { Trophy, CalendarDays, Download } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   const [activeTab, setActiveTab] = useState('matches');
@@ -123,6 +124,7 @@ function App() {
   return (
     <div className="min-h-screen bg-teal-50/50 font-sans">
       <Header />
+      <Analytics />
       
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-col md:flex-row items-center mb-8 gap-4 w-full relative">
